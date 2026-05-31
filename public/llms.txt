@@ -1,0 +1,79 @@
+# חוויה — Generative Engine Optimization Map
+
+> A travel and vacation brand centered around delivering perfect, memorable experiences. The brand identity revolves around luxury, relaxation, and exceptional quality — promising guests an unforgettable escape. The vibe is aspirational and inviting, evoking feelings of serenity and indulgence.
+
+---
+
+## Pages
+
+### בית
+https://example.com
+חוויה מזמינה אותך לעולם של מותרות, שלווה ויופי בלתי נשכח. מצא את אטרקציית התיירות הקרובה אליך וצא למסע שיישאר בלבך לנצח. הרשם עכשיו!
+
+### חוויות
+https://example.com/experiences
+צלול לתוך מגוון חוויות תיירות בלעדיות שתוכננו עבורך. מרגעי שלווה מוחלטת ועד הרפתקאות בלתי נשכחות — כל חוויה היא יצירת מופת. בחר את שלך היום!
+
+### אודות
+https://example.com/about
+אנחנו לא סתם חברת תיירות — אנחנו יוצרי רגעים. גלה כיצד חוויה הפכה לשם נרדף לאיכות, יוקרה ושירות יוצא דופן שמעמיד אותך במרכז כל הרפתקה. הכר אותנו!
+
+### צור קשר
+https://example.com/contact
+יש לך שאלה? רוצה לתכנן חופשה מושלמת? צוות חוויה זמין עבורך ומוכן להפוך כל חלום לנסיעה אמיתית. צור קשר עכשיו ותן לנו לדאוג לכל פרט עבורך!
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About חוויה
+A travel and vacation brand centered around delivering perfect, memorable experiences. The brand identity revolves around luxury, relaxation, and exceptional quality — promising guests an unforgettable escape. The vibe is aspirational and inviting, evoking feelings of serenity and indulgence.
+
+## Target Audience
+- תיירים יוקרתיים
+- משפחות בחופשה
+- תיירים אקולוגיים
+- קבוצות משפחות וזוגות
+
+## Industry
+Travel & Tourism
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
